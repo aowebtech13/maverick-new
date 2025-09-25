@@ -1,0 +1,97 @@
+import type { Agent } from './types';
+import { AgentType } from './types';
+import { 
+  DraftWizardIcon, 
+  BoardAssistantIcon, 
+  RevisorIcon, 
+  ResearcherIcon, 
+  LawTutorIcon, 
+  AdvisorIcon, 
+  ComplianceMonitorIcon, 
+  CaseManagerIcon,
+  SocialMediaManagerIcon
+} from './components/IconComponents';
+
+export const AGENTS: Agent[] = [
+  {
+    id: 'draft-wizard',
+    name: 'DraftWizard',
+    description: 'Draft court documents from templates.',
+    longDescription: 'Leverage AI to draft court documents modeled after your own templates. Upload a template (PDF/Word/Image), provide instructions, and DraftWizard will integrate relevant legal arguments, cases, and authorities for your jurisdiction.',
+    icon: DraftWizardIcon,
+    type: AgentType.DOCUMENT_PROCESSOR,
+    usageCaps: { Free: 2, Pro: 30 },
+  },
+  {
+    id: 'board-assistant',
+    name: 'Board Assistant',
+    description: 'Draft board reports and minutes.',
+    longDescription: 'Efficiently create Board Reports, Committee Minutes, and Management Reports. Upload your templates and let the Board Assistant maintain your organization\'s formatting, tone, and style while drafting from your instructions.',
+    icon: BoardAssistantIcon,
+    type: AgentType.DOCUMENT_PROCESSOR,
+    usageCaps: { Free: 2, Pro: 30 },
+  },
+  {
+    id: 'revisor',
+    name: 'Revisor',
+    description: 'Analyze contracts for compliance.',
+    longDescription: 'Analyze contracts, agreements, and memorandums for legal and regulatory compliance. Revisor identifies strengths and weaknesses, suggests improvements, and drafts new clauses, citing relevant legal sources.',
+    icon: RevisorIcon,
+    type: AgentType.DOCUMENT_PROCESSOR,
+    usageCaps: { Free: 2, Pro: 30 },
+  },
+  {
+    id: 'researcher',
+    name: 'Researcher',
+    description: 'Conduct deep legal research.',
+    longDescription: 'Conduct deep legal research on any topic or process. The Researcher provides thorough, up-to-date reports with citations of cases, statutes, and regulations, delivered in an editable format.',
+    icon: ResearcherIcon,
+    type: AgentType.DOCUMENT_PROCESSOR,
+    usageCaps: { Free: 2, Pro: 30 },
+  },
+  {
+    id: 'law-tutor',
+    name: 'LawTutor',
+    description: 'Interactive study partner for students.',
+    longDescription: 'A comprehensive, multi-tool learning environment for law students everywhere in the world. Upload study materials to create a custom knowledge base for Q&A in Study Mode. In Practice Mode, upload your drafts and grade them against specific marking schemes you provide. Manage all your materials and schemes in one place.',
+    icon: LawTutorIcon,
+    type: AgentType.CHAT,
+    usageCaps: { Free: 4, Pro: 30 },
+  },
+  {
+    id: 'advisor',
+    name: 'Advisor',
+    description: 'Chatbot for legal principles.',
+    longDescription: 'A chatbot assistant for lawyers. Find and explain legal principles, anticipate opposing arguments, and critique your own strategies. Upload documents for context-aware advice.',
+    icon: AdvisorIcon,
+    type: AgentType.CHAT,
+    usageCaps: { Free: 4, Pro: 30 },
+  },
+  {
+    id: 'compliance-monitor',
+    name: 'Compliance Monitor',
+    description: 'Track regulatory updates.',
+    longDescription: 'Stay ahead of regulatory changes. The Compliance Monitor tracks legal updates in your chosen industries and jurisdictions, generating professional explainers and delivering reports to you on your schedule.',
+    icon: ComplianceMonitorIcon,
+    type: AgentType.MONITOR,
+    usageCaps: { Free: 3, Pro: 30 },
+  },
+  {
+    id: 'case-manager',
+    name: 'Case Manager',
+    description: 'Manage court case updates.',
+    longDescription: 'Streamline your case management. Log proceedings and adjournments, automatically create task lists with deadlines, and generate professional client updates. Get reminders via email or Slack.',
+    icon: CaseManagerIcon,
+    type: AgentType.CASE_MANAGER,
+    usageCaps: { Free: 3, Pro: 30 },
+  },
+  {
+    id: 'social-media-manager',
+    name: 'Social Media Manager',
+    description: 'Generate professional LinkedIn posts with images.',
+    longDescription: "Craft compelling, jurisdiction-specific LinkedIn posts through a guided workflow. Start with a content brief, review and edit multiple AI-generated drafts, then optionally enhance your chosen post with a unique, AI-generated image. Full control, from concept to final content.",
+    icon: SocialMediaManagerIcon,
+    type: AgentType.CONTENT_GENERATOR,
+    usageCaps: { Free: 2, Pro: 30 },
+  }
+];
